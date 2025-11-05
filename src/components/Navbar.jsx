@@ -13,7 +13,7 @@ export default function Navbar({ scrolled}){
                     <img 
                     src="/logo.png" 
                     alt="CodeFlow" 
-                    className="w-6 h-6 sm:w-8 sm:h-8"
+                    className="w-7 h-6 sm:w-8 sm:h-8"
                     />
                 </div>
                 <span className="text-lg sm:text-xl md:text-2xl font-medium">

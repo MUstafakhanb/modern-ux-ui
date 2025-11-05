@@ -136,11 +136,8 @@ export default function Pricing() {
 
               {/* Button */}
               <button
-                className={`w-full py-2.5 sm:py-3 px-4 sm:px-6 rounded-lg font-semibold transition-all duration-300 mt-auto hover:scale-105 cursor-pointer text-sm sm:text-base ${
-                  plan.mostPopular
-                    ? "bg-gradient-to-b from-blue-500 to-cyan-500"
-                    : "bg-white/5 border border-white/10 hover:bg-white/10"
-                }`}
+                className="w-full py-2.5 sm:py-3 px-4 sm:px-6 rounded-lg font-semibold transition-all duration-300 mt-auto hover:scale-105 cursor-pointer text-sm sm:text-base 
+                bg-gradient-to-b from-blue-500 to-cyan-500 border border-blue-500/40 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/20 text-white"
               >
                 Get Started
               </button>
@@ -161,3 +158,4 @@ export default function Pricing() {
     </section>
   );
 }
+

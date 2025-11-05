@@ -3,7 +3,7 @@ const testimonials = [
     name: "Sarah Chen",
     role: "Senior Developer",
     image:
-      "https://images.pexels.com/photos/774909/pexels-photo-774909.jpg?auto=compress&cs=tinysrgb&w=200",
+      "https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=400",
     content:
       "This AI-powered development platform has revolutionized how we write code. The intelligent features save us hours every day.",
   },
@@ -11,7 +11,7 @@ const testimonials = [
     name: "Marcus Rodriguez",
     role: "Tech Lead",
     image:
-      "https://images.pexels.com/photos/220453/pexels-photo-220453.jpg?auto=compress&cs=tinysrgb&w=200",
+      "https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg",
     content:
       "The automated testing and debugging features are game-changers. We ship code faster and with more confidence than ever before.",
   },
@@ -19,7 +19,7 @@ const testimonials = [
     name: "Emily Watson",
     role: "CTO",
     image:
-      "https://images.pexels.com/photos/415829/pexels-photo-415829.jpg?auto=compress&cs=tinysrgb&w=200",
+      "https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg",
     content:
       "Our development velocity increased by 300% since adopting this platform. It's like having a senior developer pair programming with every team member.",
   },
